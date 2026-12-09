@@ -6,9 +6,9 @@ My investigation explores objects around earth like asteroid sizes, velocities, 
 ## My Project
 -[Near-Earth Objects Investigation](https://github.com/lenhallor/cs130project)
 ## Skills I developed
--Python Programming
--Matplotlib charts
--Github
--Jupyter Notebook
--Data analysis and visualization
--Pandas
+- Python Programming
+- Matplotlib charts
+- Github
+- Jupyter Notebook
+- Data analysis and visualization
+- Pandas
